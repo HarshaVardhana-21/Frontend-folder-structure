@@ -1,0 +1,22 @@
+Vite project
+Node version - 20.11.0
+
+--- Run the project using the cmd
+        npm run dev
+        npm run dev:local || npm run dev:dev
+        npm run dev:staging
+        npm run dev:production
+
+
+--- Build the project locally using the cmd
+        npm run build
+
+
+--- Build the project in different env mode using the cmd
+        npm run build -- --mode dev
+        npm run build -- --mode staging
+        npm run build -- --mode production
+
+
+--- Preview the respective build using the cmd
+        npm run preview
